@@ -1,0 +1,1522 @@
+@import url('https://fonts.googleapis.com/css2?family=Changa:wght@200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&family=Changa:wght@200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&family=Changa:wght@200..800&family=Electrolize&display=swap');
+
+
+
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+nav {
+    background: #131313;
+    height: 5rem;
+    display: flex;
+}
+
+.logos {
+    display: flex;
+}
+
+.logo1 {
+    padding: 26px 10px 0 23px;
+}
+
+.logo2 {
+    padding: 26px 10px 0 23px;
+}
+
+.tong {
+    margin: 28px 0 0 7.5rem;
+    display: flex;
+    gap: 50px;
+}
+
+.tong a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: 300;
+    font-size: 14px;    
+    font-family: "Changa", sans-serif;
+}
+
+
+.search{
+    padding-top: 20px;
+    padding-left: 7.3rem;
+}
+
+
+
+
+.shrink img {
+    transition: 1s ease;
+}
+
+.shrink img:hover {
+    -webkit-transform: scale(0.8);
+    -ms-transform: scale(0.8);
+    transform: scale(0.8);
+    transition: 1s ease;
+}
+
+
+
+
+
+/* button 7 */
+
+
+.custom-btn-7 {
+    margin: 20px;
+    width: 120px;
+    height: 40px;
+    color: #000;
+    border-radius: 10px;
+    padding: 10px 25px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 500;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    font-family: "Electrolize", sans-serif;
+    /* display: inline-block; */
+    /* box-shadow: inset 2px 2px 2px 0px rgba(255, 255, 255, .5),
+    7px 7px 20px 0px rgba(0, 0, 0, .1),
+    4px 4px 5px 0px rgba(0, 0, 0, .1);
+    /* outline: none; */
+}
+
+.btn-7 {
+    background: linear-gradient(135deg, rgba(255, 51, 66) 0%, rgb(255, 48, 64) 0.01%, rgba(255, 125, 102) 100%);
+    line-height: 44px;
+    padding: 0;
+    border: none;
+}
+
+.btn-7 span {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.btn-7:before,
+.btn-7:after {
+    position: absolute;
+    content: "";
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 48, 64);
+    /* box-shadow:
+    -7px -7px 20px 0px rgba(255, 255, 255, .9),
+    -4px -4px 5px 0px rgba(255, 255, 255, .9),
+    7px 7px 20px 0px rgba(0, 0, 0, .2),
+    4px 4px 5px 0px rgba(0, 0, 0, .3); */
+    transition: all 0.3s ease;
+}
+
+.btn-7:before {
+    height: 0%;
+    width: 2px;
+}
+
+.btn-7:after {
+    width: 0%;
+    height: 2px;
+}
+
+.btn-7:hover {
+    color: rgb(255, 48, 64);
+    background: transparent;
+}
+
+.btn-7:hover:before {
+    height: 100%;
+}
+
+.btn-7:hover:after {
+    width: 100%;
+}
+
+.btn-7 span:before,
+.btn-7 span:after {
+    position: absolute;
+    content: "";
+    left: 0;
+    top: 0;
+    background: rgba(255, 48, 64);
+    /* box-shadow:
+    -4px -4px 10px 0px rgba(255, 255, 255, .9),
+    -2px -2px 5px 0px rgba(255, 255, 255, .9),
+    4px 4px -10px 0px rgba(0, 0, 0, .2),
+    2px 2px -10px 0px rgba(0, 0, 0, .3); */
+    transition: all 0.3s ease;
+}
+
+.btn-7 span:before {
+    width: 2px;
+    height: 0%;
+}
+
+.btn-7 span:after {
+    height: 2px;
+    width: 0%;
+}
+
+.btn-7 span:hover:before {
+    height: 100%;
+}
+
+.btn-7 span:hover:after {
+    width: 100%;
+}
+
+
+
+
+.all {
+    background-image: url(imgs/firstgif.gif);
+    height: 100vh;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.alll {
+    text-align: center;
+    padding-top: 32vh;
+}
+
+.one {
+    color: #ffffff;
+    padding-bottom: 40px;
+    font-family: "Changa", sans-serif;
+}
+
+.two {
+    padding-bottom: 30px;
+}
+
+
+
+
+/* button 8*/
+
+
+.custom-btn-8 {
+    margin: 20px;
+    width: 140px;
+    height: 45px;
+    color: #ffffff;
+    /* border-radius: 10px; */
+    padding: 10px 25px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 50px;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+    font-family: "Electrolize", sans-serif;
+    /* box-shadow: inset 2px 2px 2px 0px rgba(255, 255, 255, .5),
+        7px 7px 20px 0px rgba(0, 0, 0, .1),
+        4px 4px 5px 0px rgba(0, 0, 0, .1);
+    /* outline: none; */
+}
+
+.btn-8 {
+    background: linear-gradient(135deg, rgba(255, 51, 66) 0%, rgb(255, 48, 64) 0.01%, rgba(255, 125, 102) 100%);
+    line-height: 44px;
+    padding: 0;
+    border: none;
+}
+
+.btn-8 span {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.btn-8:before,
+.btn-8:after {
+    position: absolute;
+    content: "";
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 48, 64);
+    /* box-shadow:
+        -7px -7px 20px 0px rgba(255, 255, 255, .9),
+        -4px -4px 5px 0px rgba(255, 255, 255, .9),
+        7px 7px 20px 0px rgba(0, 0, 0, .2),
+        4px 4px 5px 0px rgba(0, 0, 0, .3); */
+    transition: all 0.3s ease;
+}
+
+.btn-8:before {
+    height: 0%;
+    width: 2px;
+}
+
+.btn-8:after {
+    width: 0%;
+    height: 2px;
+}
+
+.btn-8:hover {
+    color: rgb(255, 48, 64);
+    background: transparent;
+}
+
+.btn-8:hover:before {
+    height: 100%;
+}
+
+.btn-8:hover:after {
+    width: 100%;
+}
+
+.btn-8 span:before,
+.btn-8 span:after {
+    position: absolute;
+    content: "";
+    left: 0;
+    top: 0;
+    background: rgba(255, 48, 64);
+    /* box-shadow:
+        -4px -4px 10px 0px rgba(255, 255, 255, .9),
+        -2px -2px 5px 0px rgba(255, 255, 255, .9),
+        4px 4px -10px 0px rgba(0, 0, 0, .2),
+        2px 2px -10px 0px rgba(0, 0, 0, .3); */
+    transition: all 0.3s ease;
+}
+
+.btn-8 span:before {
+    width: 2px;
+    height: 0%;
+}
+
+.btn-8 span:after {
+    height: 2px;
+    width: 0%;
+}
+
+.btn-8 span:hover:before {
+    height: 100%;
+}
+
+.btn-8 span:hover:after {
+    width: 100%;
+}
+
+.aalu {
+    display: flex;
+    gap: 100vh;
+    margin-left: 8rem;
+    margin-top: 35px;
+}
+
+#hash {
+    text-decoration: none;
+    color: #000;
+}
+
+#haash {
+    text-decoration: none;
+    color: #000;
+}
+
+#haaash {
+    text-decoration: none;
+    color: #000;
+}
+
+.sndall {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    margin: 0 8rem 5rem 8rem;
+}
+
+.oone {
+    font-size: 6rem;
+    color: #ff4655;
+    font-weight: 500;
+    font-family: "Changa One", sans-serif;
+    font-weight: 400;
+}
+
+.ttwo {
+    padding-top: 1rem;
+}
+
+.hikky {
+    text-decoration: none;
+    color: #ff4655;
+    font-weight: 500;
+    font-family: "Changa", sans-serif;
+}
+
+.qwz {
+    display: flex;
+    gap: 15px;
+    padding: 15px 0 15px 0;
+}
+
+.qwf {
+    display: flex;
+    gap: 15px;
+    padding: 15px 0 15px 0;
+}
+
+.qwa {
+    display: flex;
+    gap: 15px;
+    padding: 15px 0 15px 0;
+}
+
+.tws{
+    line-height: 18px;
+    font-family: "Changa", sans-serif;
+}
+.twr{
+    line-height: 18px;
+    font-family: "Changa", sans-serif;
+}
+.twd{
+    line-height: 18px;
+    font-family: "Changa", sans-serif;
+}
+
+
+
+
+.twe {
+    font-size: 22px;
+    line-height: 20px;
+    font-family: "Changa", sans-serif;
+    width: 20rem;
+}
+
+.twy {
+    font-size: 22px;
+    font-family: "Changa", sans-serif;
+    line-height: 20px;
+}
+
+.twg {
+    font-size: 22px;
+    font-family: "Changa", sans-serif;
+    line-height: 20px;
+    width: 24rem;
+}
+
+.twq {
+    color: #ff4655;
+    font-family: "Changa", sans-serif;
+    line-height: 19px;
+}
+
+.twt {
+    color: #ff4655;
+    font-family: "Changa", sans-serif;
+    line-height: 19px;
+}
+
+.twf {
+    color: #ff4655;
+    font-family: "Changa", sans-serif;
+    line-height: 19px;
+}
+
+.tingting {
+    background-image: url(imgs/fourthimg.jpg);
+    height: 120vh;
+    margin-top: 35px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hulululu {
+    padding-left: 9.5rem;
+    align-items: center;
+}
+
+.aggi {
+    font-size: 30px;
+    color: #ffffff;
+    padding: 17rem 0 1rem 0;
+    font-family: "Changa", sans-serif;
+}
+
+.baggi {
+    font-size: 10rem;
+    color: #ffffff;
+    padding-bottom: 2.5rem;
+    font-family: "Changa One", sans-serif;
+    font-weight: 400;
+}
+
+
+
+
+
+/* button 9*/
+
+
+.custom-btn-9 {
+    /* margin: 20px; */
+    width: 180px;
+    height: 45px;
+    color: #ffffff;
+    /* border-radius: 10px; */
+    padding: 10px 25px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 50px;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+    font-family: "Electrolize", sans-serif;
+    /* box-shadow: inset 2px 2px 2px 0px rgba(255, 255, 255, .5),
+        7px 7px 20px 0px rgba(0, 0, 0, .1),
+        4px 4px 5px 0px rgba(0, 0, 0, .1);
+    /* outline: none; */
+}
+
+.btn-9 {
+    background: linear-gradient(135deg, rgba(255, 51, 66) 0%, rgb(255, 48, 64) 0.01%, rgba(255, 125, 102) 100%);
+    line-height: 44px;
+    padding: 0;
+    border: none;
+}
+
+.btn-9 span {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.btn-9:before,
+.btn-9:after {
+    position: absolute;
+    content: "";
+    right: 0;
+    bottom: 0;
+    background: rgb(255, 255, 255);
+    /* box-shadow:
+        -7px -7px 20px 0px rgba(255, 255, 255, .9),
+        -4px -4px 5px 0px rgba(255, 255, 255, .9),
+        7px 7px 20px 0px rgba(0, 0, 0, .2),
+        4px 4px 5px 0px rgba(0, 0, 0, .3); */
+    transition: all 0.3s ease;
+}
+
+.btn-9:before {
+    height: 0%;
+    width: 2px;
+}
+
+.btn-9:after {
+    width: 0%;
+    height: 2px;
+}
+
+.btn-9:hover {
+    color: rgb(255, 255, 255);
+    background: transparent;
+}
+
+.btn-9:hover:before {
+    height: 100%;
+}
+
+.btn-9:hover:after {
+    width: 100%;
+}
+
+.btn-9 span:before,
+.btn-9 span:after {
+    position: absolute;
+    content: "";
+    left: 0;
+    top: 0;
+    background: rgb(255, 255, 255);
+    /* box-shadow:
+        -4px -4px 10px 0px rgba(255, 255, 255, .9),
+        -2px -2px 5px 0px rgba(255, 255, 255, .9),
+        4px 4px -10px 0px rgba(0, 0, 0, .2),
+        2px 2px -10px 0px rgba(0, 0, 0, .3); */
+    transition: all 0.3s ease;
+}
+
+.btn-9 span:before {
+    width: 2px;
+    height: 0%;
+}
+
+.btn-9 span:after {
+    height: 2px;
+    width: 0%;
+}
+
+.btn-9 span:hover:before {
+    height: 100%;
+}
+
+.btn-9 span:hover:after {
+    width: 100%;
+}
+
+.andi {
+    margin: 5rem 0 8rem 12rem;
+}
+
+.mndi {
+    color: #0f1923;
+    font-size: 8rem;
+    font-family: "Changa One", sans-serif;
+    font-weight: 400;
+}
+
+.sndi {
+    color: #272727;
+    font-size: 24px;
+    padding: 35px 0 0 40px;
+    font-family: "Changa", sans-serif;
+}
+
+.teri {
+    width: 17rem;
+    padding: 35px 10rem 0 40px;
+    color: #4f4848;
+    line-height: 25px;
+    font-family: "Changa", sans-serif;
+}
+
+.gnd {
+    background-image: url(imgs/secondgif.gif);
+    height: 60vh;
+    width: 56%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.dndi {
+    display: flex;
+}
+
+
+/* button 10*/
+
+
+.custom-btn-10 {
+    margin-top: 4rem;
+    width: 220px;
+    height: 45px;
+    color: #ffffff;
+    /* border-radius: 10px; */
+    padding: 10px 25px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 50px;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+    font-family: "Electrolize", sans-serif;
+    /* box-shadow: inset 2px 2px 2px 0px rgba(255, 255, 255, .5),
+        7px 7px 20px 0px rgba(0, 0, 0, .1),
+        4px 4px 5px 0px rgba(0, 0, 0, .1);
+    /* outline: none; */
+}
+
+.btn-10 {
+    background: linear-gradient(135deg, rgba(255, 51, 66) 0%, rgb(255, 48, 64) 0.01%, rgba(255, 125, 102) 100%);
+    line-height: 44px;
+    padding: 0;
+    border: none;
+}
+
+.btn-10 span {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.btn-10:before,
+.btn-10:after {
+    position: absolute;
+    content: "";
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 48, 64);
+    /* box-shadow:
+        -7px -7px 20px 0px rgba(255, 255, 255, .9),
+        -4px -4px 5px 0px rgba(255, 255, 255, .9),
+        7px 7px 20px 0px rgba(0, 0, 0, .2),
+        4px 4px 5px 0px rgba(0, 0, 0, .3); */
+    transition: all 0.3s ease;
+}
+
+.btn-10:before {
+    height: 0%;
+    width: 2px;
+}
+
+.btn-10:after {
+    width: 0%;
+    height: 2px;
+}
+
+.btn-10:hover {
+    color: rgb(255, 48, 64);
+    background: transparent;
+}
+
+.btn-10:hover:before {
+    height: 100%;
+}
+
+.btn-10:hover:after {
+    width: 100%;
+}
+
+.btn-10 span:before,
+.btn-10 span:after {
+    position: absolute;
+    content: "";
+    left: 0;
+    top: 0;
+    background: rgba(255, 48, 64);
+    /* box-shadow:
+        -4px -4px 10px 0px rgba(255, 255, 255, .9),
+        -2px -2px 5px 0px rgba(255, 255, 255, .9),
+        4px 4px -10px 0px rgba(0, 0, 0, .2),
+        2px 2px -10px 0px rgba(0, 0, 0, .3); */
+    transition: all 0.3s ease;
+}
+
+.btn-10 span:before {
+    width: 2px;
+    height: 0%;
+}
+
+.btn-10 span:after {
+    height: 2px;
+    width: 0%;
+}
+
+.btn-10 span:hover:before {
+    height: 100%;
+}
+
+.btn-10 span:hover:after {
+    width: 100%;
+}
+
+
+.aaahhh {
+    display: flex;
+}
+
+.fkfk {
+    padding-left: 50px;
+}
+
+.eena {
+    background-color: #ff4655;
+    color: #ffffff;
+}
+
+.meena {
+    margin-left: 35px;
+}
+
+.dika {
+    width: 50px;
+    font-size: 8rem;
+    padding: 6rem 0 2rem 0;
+    font-family: "Changa One", sans-serif;
+    font-weight: 400;
+    line-height: 6.5rem;
+}
+
+.hola {
+    font-size: 23px;
+    padding-bottom: 1.5rem;
+    font-family: "Changa", sans-serif;
+}
+
+.bsdka {
+    /* font-size: 18px; */
+    width: 25rem;
+    line-height: 25px;
+    font-family: "Changa", sans-serif;
+}
+
+
+/* button 11*/
+
+
+.custom-btn-11 {
+    margin-top: 4rem;
+    width: 220px;
+    height: 45px;
+    color: #000000;
+    /* border-radius: 10px; */
+    padding: 10px 25px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 50px;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+    font-family: "Electrolize", sans-serif;
+    /* box-shadow: inset 2px 2px 2px 0px rgba(255, 255, 255, .5),
+        7px 7px 20px 0px rgba(0, 0, 0, .1),
+        4px 4px 5px 0px rgba(0, 0, 0, .1);
+    /* outline: none; */
+}
+
+.btn-11 {
+    /* background: linear-gradient(135deg, rgba(255, 51, 66) 0%, rgb(255, 48, 64) 0.01%, rgba(255, 125, 102) 100%); */
+    background: #ffffff;
+    line-height: 44px;
+    padding: 0;
+    border: none;
+}
+
+.btn-11 span {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.btn-11:before,
+.btn-11:after {
+    position: absolute;
+    content: "";
+    right: 0;
+    bottom: 0;
+    background: rgb(255, 255, 255);
+    /* box-shadow:
+        -7px -7px 20px 0px rgba(255, 255, 255, .9),
+        -4px -4px 5px 0px rgba(255, 255, 255, .9),
+        7px 7px 20px 0px rgba(0, 0, 0, .2),
+        4px 4px 5px 0px rgba(0, 0, 0, .3); */
+    transition: all 0.3s ease;
+}
+
+.btn-11:before {
+    height: 0%;
+    width: 2px;
+}
+
+.btn-11:after {
+    width: 0%;
+    height: 2px;
+}
+
+.btn-11:hover {
+    color: rgb(255, 253, 253);
+    background: transparent;
+}
+
+.btn-11:hover:before {
+    height: 100%;
+}
+
+.btn-11:hover:after {
+    width: 100%;
+}
+
+.btn-11 span:before,
+.btn-11 span:after {
+    position: absolute;
+    content: "";
+    left: 0;
+    top: 0;
+    background: rgb(255, 255, 255);
+    /* box-shadow:
+        -4px -4px 10px 0px rgba(255, 255, 255, .9),
+        -2px -2px 5px 0px rgba(255, 255, 255, .9),
+        4px 4px -10px 0px rgba(0, 0, 0, .2),
+        2px 2px -10px 0px rgba(0, 0, 0, .3); */
+    transition: all 0.3s ease;
+}
+
+.btn-11 span:before {
+    width: 2px;
+    height: 0%;
+}
+
+.btn-11 span:after {
+    height: 2px;
+    width: 0%;
+}
+
+.btn-11 span:hover:before {
+    height: 100%;
+}
+
+.btn-11 span:hover:after {
+    width: 100%;
+}
+
+
+
+
+
+
+.aakad {
+    display: flex;
+    background-image: url(imgs/fifthimg.png);
+    height: 40rem;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.bakkad {
+    color: #0f1923;
+    font-size: 7rem;
+    padding: 5rem 0 2rem 0;
+    font-family: "Changa One", sans-serif;
+    font-weight: 400;
+}
+
+.bambe {
+    color: #272727;
+    font-size: 23px;
+    padding-bottom: 1.5rem;
+    font-family: "Changa", sans-serif;
+}
+
+.boo {
+    /* font-size: 18px; */
+    color: #4f4848;
+    width: 25rem;
+    line-height: 25px;
+    font-family: "Changa", sans-serif;
+}
+
+.assi {
+    margin: 5rem 0 12rem 12rem;
+}
+
+
+
+
+
+
+
+
+
+
+/* button 12*/
+
+
+.custom-btn-12 {
+    margin-top: 25px;
+    width: 160px;
+    height: 45px;
+    color: #ffffff;
+    /* border-radius: 10px; */
+    /* padding: 12px 25px; */
+    font-family: 'Lato', sans-serif;
+    font-weight: 50px;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+    font-family: "Electrolize", sans-serif;
+    /* box-shadow: inset 2px 2px 2px 0px rgba(255, 255, 255, .5),
+        7px 7px 20px 0px rgba(0, 0, 0, .1),
+        4px 4px 5px 0px rgba(0, 0, 0, .1);
+    /* outline: none; */
+}
+
+.btn-12 {
+    background: linear-gradient(135deg, rgba(255, 51, 66) 0%, rgb(255, 48, 64) 0.01%, rgba(255, 125, 102) 100%);
+    line-height: 44px;
+    padding: 0;
+    border: none;
+}
+
+.btn-12 span {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.btn-12:before,
+.btn-12:after {
+    position: absolute;
+    content: "";
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 48, 64);
+    /* box-shadow:
+        -7px -7px 20px 0px rgba(255, 255, 255, .9),
+        -4px -4px 5px 0px rgba(255, 255, 255, .9),
+        7px 7px 20px 0px rgba(0, 0, 0, .2),
+        4px 4px 5px 0px rgba(0, 0, 0, .3); */
+    transition: all 0.3s ease;
+}
+
+.btn-12:before {
+    height: 0%;
+    width: 2px;
+}
+
+.btn-12:after {
+    width: 0%;
+    height: 2px;
+}
+
+.btn-12:hover {
+    color: rgb(255, 48, 64);
+    background: transparent;
+}
+
+.btn-12:hover:before {
+    height: 100%;
+}
+
+.btn-12:hover:after {
+    width: 100%;
+}
+
+.btn-12 span:before,
+.btn-12 span:after {
+    position: absolute;
+    content: "";
+    left: 0;
+    top: 0;
+    background: rgba(255, 48, 64);
+    /* box-shadow:
+        -4px -4px 10px 0px rgba(255, 255, 255, .9),
+        -2px -2px 5px 0px rgba(255, 255, 255, .9),
+        4px 4px -10px 0px rgba(0, 0, 0, .2),
+        2px 2px -10px 0px rgba(0, 0, 0, .3); */
+    transition: all 0.3s ease;
+}
+
+.btn-12 span:before {
+    width: 2px;
+    height: 0%;
+}
+
+.btn-12 span:after {
+    height: 2px;
+    width: 0%;
+}
+
+.btn-12 span:hover:before {
+    height: 100%;
+}
+
+.btn-12 span:hover:after {
+    width: 100%;
+}
+
+
+
+
+.footer1 {
+    background-color: #292929;
+    height: 4.5rem;
+
+}
+
+.jaaa {
+    display: flex;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    padding-top: 15px;
+    text-align: center;
+}
+
+.ankr {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500;
+    /* font-size: 20px; */
+    padding-top: 20px;
+}
+
+
+
+
+
+
+
+/* button 13*/
+
+
+.custom-btn-13 {
+    /* margin-top: 25px; */
+    width: 160px;
+    height: 45px;
+    color: #ffffff;
+    /* border-radius: 10px; */
+    /* padding: 12px 25px; */
+    font-family: 'Lato', sans-serif;
+    font-weight: 50px;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+    font-family: "Electrolize", sans-serif;
+    /* box-shadow: inset 2px 2px 2px 0px rgba(255, 255, 255, .5),
+        7px 7px 20px 0px rgba(0, 0, 0, .1),
+        4px 4px 5px 0px rgba(0, 0, 0, .1);
+    /* outline: none; */
+}
+
+.btn-13 {
+    /* background: linear-gradient(135deg, rgba(255, 51, 66) 0%, rgb(255, 48, 64) 0.01%, rgba(255, 125, 102) 100%); */
+    line-height: 44px;
+    padding: 0;
+    border: none;
+}
+
+.btn-13 span {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.btn-13:before,
+.btn-13:after {
+    position: absolute;
+    content: "";
+    right: 0;
+    bottom: 0;
+    background: #ffffff;
+    /* box-shadow:
+        -7px -7px 20px 0px rgba(255, 255, 255, .9),
+        -4px -4px 5px 0px rgba(255, 255, 255, .9),
+        7px 7px 20px 0px rgba(0, 0, 0, .2),
+        4px 4px 5px 0px rgba(0, 0, 0, .3); */
+    transition: all 0.3s ease;
+}
+
+.btn-13:before {
+    height: 0%;
+    width: 2px;
+}
+
+.btn-13:after {
+    width: 0%;
+    height: 2px;
+}
+
+.btn-13:hover {
+    color: #ffffff;
+    background: transparent;
+}
+
+.btn-13:hover:before {
+    height: 100%;
+}
+
+.btn-13:hover:after {
+    width: 100%;
+}
+
+.btn-13 span:before,
+.btn-13 span:after {
+    position: absolute;
+    content: "";
+    left: 0;
+    top: 0;
+    background: #ffffff;
+    /* box-shadow:
+        -4px -4px 10px 0px rgba(255, 255, 255, .9),
+        -2px -2px 5px 0px rgba(255, 255, 255, .9),
+        4px 4px -10px 0px rgba(0, 0, 0, .2),
+        2px 2px -10px 0px rgba(0, 0, 0, .3); */
+    transition: all 0.3s ease;
+}
+
+.btn-13 span:before {
+    width: 2px;
+    height: 0%;
+}
+
+.btn-13 span:after {
+    height: 2px;
+    width: 0%;
+}
+
+.btn-13 span:hover:before {
+    height: 100%;
+}
+
+.btn-13 span:hover:after {
+    width: 100%;
+}
+
+/* button 14*/
+
+
+.custom-btn-14 {
+    /* margin-top: 25px; */
+    width: 20rem;
+    height: 45px;
+    color: #ffffff;
+    /* border-radius: 10px; */
+    /* padding: 12px 25px; */
+    font-family: 'Lato', sans-serif;
+    font-weight: 50px;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+    font-family: "Electrolize", sans-serif;
+    /* box-shadow: inset 2px 2px 2px 0px rgba(255, 255, 255, .5),
+        7px 7px 20px 0px rgba(0, 0, 0, .1),
+        4px 4px 5px 0px rgba(0, 0, 0, .1);
+    /* outline: none; */
+}
+
+.btn-14 {
+    /* background: linear-gradient(135deg, rgba(255, 51, 66) 0%, rgb(255, 48, 64) 0.01%, rgba(255, 125, 102) 100%); */
+    line-height: 44px;
+    padding: 0;
+    border: none;
+}
+
+.btn-14 span {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.btn-14:before,
+.btn-14:after {
+    position: absolute;
+    content: "";
+    right: 0;
+    bottom: 0;
+    background: #ffffff;
+    /* box-shadow:
+        -7px -7px 20px 0px rgba(255, 255, 255, .9),
+        -4px -4px 5px 0px rgba(255, 255, 255, .9),
+        7px 7px 20px 0px rgba(0, 0, 0, .2),
+        4px 4px 5px 0px rgba(0, 0, 0, .3); */
+    transition: all 0.3s ease;
+}
+
+.btn-14:before {
+    height: 0%;
+    width: 2px;
+}
+
+.btn-14:after {
+    width: 0%;
+    height: 2px;
+}
+
+.btn-14:hover {
+    color: #ffffff;
+    background: transparent;
+}
+
+.btn-14:hover:before {
+    height: 100%;
+}
+
+.btn-14:hover:after {
+    width: 100%;
+}
+
+.btn-14 span:before,
+.btn-14 span:after {
+    position: absolute;
+    content: "";
+    left: 0;
+    top: 0;
+    background: #ffffff;
+    /* box-shadow:
+        -4px -4px 10px 0px rgba(255, 255, 255, .9),
+        -2px -2px 5px 0px rgba(255, 255, 255, .9),
+        4px 4px -10px 0px rgba(0, 0, 0, .2),
+        2px 2px -10px 0px rgba(0, 0, 0, .3); */
+    transition: all 0.3s ease;
+}
+
+.btn-14 span:before {
+    width: 2px;
+    height: 0%;
+}
+
+.btn-14 span:after {
+    height: 2px;
+    width: 0%;
+}
+
+.btn-14 span:hover:before {
+    height: 100%;
+}
+
+.btn-14 span:hover:after {
+    width: 100%;
+}
+
+
+.fter2 {
+    background: #121010;
+    height: 32rem;
+}
+
+.qwe {
+    padding-top: 30px;
+    justify-content: center;
+    display: flex;
+    gap: 14px;
+}
+
+.mnb {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding-top: 30px;
+}
+
+.vcx {
+    padding-top: 30px;
+}
+
+.alv {
+    width: 35rem;
+    text-align: center;
+    color: #636262;
+    font-size: 13px;
+    padding-left: 30rem;
+    padding-top: 2rem;
+    font-family: "Changa", sans-serif;
+}
+
+
+
+
+
+.btn-3 {
+    line-height: 30px;
+    height: 30px;
+    text-align: center;
+    width: 150px;
+    cursor: pointer;
+    font-family: "Changa", sans-serif;
+}
+.btn-three {
+    color: #FFF;
+    transition: all 0.5s;
+    position: relative;
+}
+.btn-three::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    /* background-color: rgba(255, 255, 255, 0.1); */
+    transition: all 0.3s;
+}
+.btn-three:hover::before {
+    opacity: 0;
+    transform: scale(0.5, 0.5);
+}
+.btn-three::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    opacity: 0;
+    transition: all 0.3s;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 0.5rem;
+    /* border: 1px solid rgba(255, 255, 255, 0.5); */
+    transform: scale(1.2, 1.2);
+}
+.btn-three:hover::after {
+    opacity: 1;
+    transform: scale(1, 1);
+}
+
+
+
+
+
+
+.btn-4 {
+    line-height: 30px;
+    height: 30px;
+    text-align: center;
+    width: 150px;
+    cursor: pointer;
+    font-family: "Changa", sans-serif;
+}
+.btn-four {
+    color: #FFF;
+    transition: all 0.5s;
+    position: relative;
+}
+.btn-four::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    /* background-color: rgba(255, 255, 255, 0.1); */
+    transition: all 0.3s;
+}
+.btn-four:hover::before {
+    opacity: 0;
+    transform: scale(0.5, 0.5);
+}
+.btn-four::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    opacity: 0;
+    transition: all 0.3s;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 0.5rem;
+    /* border: 1px solid rgba(255, 255, 255, 0.5); */
+    transform: scale(1.2, 1.2);
+}
+.btn-four:hover::after {
+    opacity: 1;
+    transform: scale(1, 1);
+}
+
+
+
+
+
+.btn-5 {
+    line-height: 30px;
+    height: 30px;
+    text-align: center;
+    width: 170px;
+    cursor: pointer;
+    font-family: "Changa", sans-serif;
+}
+.btn-five {
+    color: #FFF;
+    transition: all 0.5s;
+    position: relative;
+}
+.btn-five::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    /* background-color: rgba(255, 255, 255, 0.1); */
+    transition: all 0.3s;
+}
+.btn-five:hover::before {
+    opacity: 0;
+    transform: scale(0.5, 0.5);
+}
+.btn-five::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    opacity: 0;
+    transition: all 0.3s;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 0.5rem;
+    /* border: 1px solid rgba(255, 255, 255, 0.5); */
+    transform: scale(1.2, 1.2);
+}
+.btn-five:hover::after {
+    opacity: 1;
+    transform: scale(1, 1);
+}
+
+
+
+.btnss{
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    padding-top: 2rem;
+}
+
+
+.tintin{
+    margin: 2rem 1em 0 41%;
+    background: #292929;
+    height: 140px;
+    width: 252px;
+    border-radius: 10px;
+}
+
+.timtimata{
+    display: flex;
+    gap: 14px;
+    padding: 1rem 0 0 1rem;
+}
+
+.txts{
+    color: #ffffff;
+    padding-top: 7 px;
+    font-family: "Changa", sans-serif;
+    line-height: 22px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
